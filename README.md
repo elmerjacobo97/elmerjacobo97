@@ -6,63 +6,43 @@
 </a>
 
 <p align="center">
-<a href="https://elmerjacobo.dev/en">Website</a> ·
-<a href="https://elmerjacobo.dev/en/blog">Blog</a> ·
-<a href="https://www.linkedin.com/in/elmerjacobo97">LinkedIn</a> ·
-<a href="https://www.tiktok.com/@elmerjacobo.dev">TikTok</a> ·
-<a href="mailto:contacto@elmerjacobo.dev">contacto@elmerjacobo.dev</a>
+  <a href="https://elmerjacobo.dev/en"><img src="assets/icon-web.svg" width="24" height="24" alt="Website" title="Website"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://elmerjacobo.dev/en/blog"><img src="assets/icon-blog.svg" width="24" height="24" alt="Blog" title="Blog"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/elmerjacobo97"><img src="assets/icon-linkedin.svg" width="24" height="24" alt="LinkedIn" title="LinkedIn"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.tiktok.com/@elmerjacobo.dev"><img src="assets/icon-tiktok.svg" width="24" height="24" alt="TikTok" title="TikTok"></a>&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="mailto:contacto@elmerjacobo.dev"><img src="assets/icon-mail.svg" width="24" height="24" alt="Email" title="Email"></a>
 </p>
 
-Currently at <a href="https://abeha.mx">ABEHA</a>. <b>Available for freelance projects.</b>
+<p align="center">Currently at <a href="https://abeha.mx">ABEHA</a> · <b>Available for freelance projects</b></p>
 
-<h3>In production</h3>
+### In production
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://tarjetly.com"><img src="assets/tarjetly.png" alt="Tarjetly" width="100%"></a>
-<p><b><a href="https://tarjetly.com">Tarjetly</a></b><br>Digital business card SaaS with Stripe subscriptions and AI features. ~200 users.</p>
-</td>
-<td width="50%" valign="top">
-<a href="https://sismol.c2e.mx"><img src="assets/sismol.png" alt="SISMOL" width="100%"></a>
-<p><b><a href="https://sismol.c2e.mx">SISMOL</a></b><br>Internal monitoring dashboard at ABEHA.</p>
-</td>
-</tr>
-</table>
+- **[Tarjetly](https://tarjetly.com)** — Digital business card SaaS with Stripe subscriptions and AI features. ~200 users.
+- **[TlalocApp](https://admin.tlalocapp.com)** — Rainwater monitoring dashboard and mobile app. ~180 users.
+- **[Pluviora](https://pluviora.abeha.mx)** — Rainwater harvesting calculator used in Peru, Mexico and Nicaragua.
+- **[SISMOL](https://sismol.c2e.mx)** — Internal monitoring dashboard at ABEHA.
 
-<p>Also: <a href="https://admin.tlalocapp.com">TlalocApp</a>, rainwater monitoring dashboard and mobile app (~180 users), and <a href="https://pluviora.abeha.mx">Pluviora</a>, a rainwater harvesting calculator used in Peru, Mexico and Nicaragua.</p>
+### Open source
 
-<h3>Open source and side projects</h3>
+| Project | What it does |
+| :-- | :-- |
+| **[cmac](https://github.com/elmerjacobo97/cmac)** | Rust CLI to see what fills your Mac, clean it safely and uninstall apps |
+| **[DriftWatch](https://github.com/elmerjacobo97/driftwatch)** | Alerts you when an external API changes its schema |
+| **[Gastly](https://github.com/elmerjacobo97/Gastly)** | Personal finance tracker with a web app and a CLI |
+| **[Forge](https://github.com/elmerjacobo97/forge)** | Developer workspace: dev board, ideas, uptime and webhooks |
+| **[Spec Flow Skills](https://github.com/elmerjacobo97/spec-flow-skills)** | Spec-driven workflow for Claude Code |
+| **[Architecture Skills](https://github.com/elmerjacobo97/tech-architecture-skills)** | Architecture rules for Next.js, React, Nuxt and Flutter |
 
-<table>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/elmerjacobo97/cmac"><img src="assets/cmac.png" alt="cmac" width="100%"></a>
-<p><b><a href="https://github.com/elmerjacobo97/cmac">cmac</a></b><br>Rust CLI to see what fills your Mac, clean it safely and uninstall apps.</p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/elmerjacobo97/driftwatch"><img src="assets/driftwatch.png" alt="DriftWatch" width="100%"></a>
-<p><b><a href="https://github.com/elmerjacobo97/driftwatch">DriftWatch</a></b><br>Alerts you when an external API changes its schema.</p>
-</td>
-</tr>
-<tr>
-<td width="50%" valign="top">
-<a href="https://github.com/elmerjacobo97/Gastly"><img src="assets/gastly.png" alt="Gastly" width="100%"></a>
-<p><b><a href="https://github.com/elmerjacobo97/Gastly">Gastly</a></b><br>Personal finance tracker with a web app and a CLI.</p>
-</td>
-<td width="50%" valign="top">
-<a href="https://github.com/elmerjacobo97/forge"><img src="assets/forge.png" alt="Forge" width="100%"></a>
-<p><b><a href="https://github.com/elmerjacobo97/forge">Forge</a></b><br>Developer workspace: dev board, ideas, uptime and webhooks.</p>
-</td>
-</tr>
-</table>
+### Latest articles
 
-<h3>Stack</h3>
+- [The Index Exists but Postgres Won't Use It: 4 Causes](https://elmerjacobo.dev/en/blog/postgres-indice-no-usado)
+- [Stripe charged the customer and they still have no access: 4 webhook mistakes](https://elmerjacobo.dev/en/blog/stripe-webhooks-errores)
+- [Your agent ignores your instructions: 4 causes and how to fix them](https://elmerjacobo.dev/en/blog/agente-ignora-instrucciones)
 
-<table>
-<tr><td><b>Web</b></td><td>TypeScript, React, Next.js, Laravel, Node.js</td></tr>
-<tr><td><b>Mobile</b></td><td>React Native, Flutter</td></tr>
-<tr><td><b>Data and infra</b></td><td>PostgreSQL, MySQL, Supabase, Docker, GCP</td></tr>
-</table>
+### Stack
 
-<p>Free cheatsheets in Spanish (Git, React, Next.js, TypeScript and more) at <a href="https://elmerjacobo.dev/es">elmerjacobo.dev</a>.</p>
+**Web** TypeScript, React, Next.js, Laravel, Node.js<br>
+**Mobile** React Native, Flutter<br>
+**Data and infra** PostgreSQL, MySQL, Supabase, Docker, GCP
+
+<p align="center"><sub>Free cheatsheets in Spanish (Git, React, Next.js, TypeScript and more) at <a href="https://elmerjacobo.dev/es">elmerjacobo.dev</a></sub></p>
