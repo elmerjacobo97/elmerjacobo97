@@ -19,24 +19,14 @@
   Currently at <a href="https://abeha.mx"><b>ABEHA</b></a> · Freelance full-stack developer · <a href="https://elmerjacobo.dev/en">elmerjacobo.dev</a>
 </p>
 
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-production-dark.svg">
-  <img src="assets/section-production-light.svg" alt="01 / In production" width="100%">
-</picture>
+### In production
 
 - **[Tarjetly](https://tarjetly.com)** — Digital business card SaaS with Stripe subscriptions and AI features (~200 users).
 - **[TlalocApp](https://admin.tlalocapp.com)** — Rainwater monitoring dashboard and mobile app (~180 users).
 - **[Pluviora](https://pluviora.abeha.mx)** — Rainwater harvesting calculator used across Peru, Mexico, and Nicaragua.
 - **[SISMOL](https://sismol.c2e.mx)** — Internal operations and monitoring dashboard at ABEHA.
 
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-opensource-dark.svg">
-  <img src="assets/section-opensource-light.svg" alt="02 / Open source" width="100%">
-</picture>
+### Open source
 
 | Project | What it does |
 | :-- | :-- |
@@ -47,23 +37,13 @@
 | **[Spec Flow Skills](https://github.com/elmerjacobo97/spec-flow-skills)** | Spec-driven development workflow for Claude Code |
 | **[Architecture Skills](https://github.com/elmerjacobo97/tech-architecture-skills)** | Architecture rules for Next.js, React, Nuxt, and Flutter |
 
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-articles-dark.svg">
-  <img src="assets/section-articles-light.svg" alt="03 / Latest articles" width="100%">
-</picture>
+### Latest articles
 
 - [The Index Exists but Postgres Won't Use It: 4 Causes](https://elmerjacobo.dev/en/blog/postgres-indice-no-usado)
 - [Stripe charged the customer and they still have no access: 4 webhook mistakes](https://elmerjacobo.dev/en/blog/stripe-webhooks-errores)
 - [Your agent ignores your instructions: 4 causes and how to fix them](https://elmerjacobo.dev/en/blog/agente-ignora-instrucciones)
 
-<br>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/section-stack-dark.svg">
-  <img src="assets/section-stack-light.svg" alt="04 / Stack" width="100%">
-</picture>
+### Stack
 
 | Area | Technologies |
 | :-- | :-- |
