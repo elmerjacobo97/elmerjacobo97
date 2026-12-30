@@ -1,22 +1,22 @@
-<a href="https://elmerjacobo.dev/en">
+<a href="https://eskala.dev/en">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" alt="Elmer Jacobo — Full-stack developer. Web apps, mobile apps and custom software for businesses." width="100%">
+    <img src="assets/hero-light.svg" alt="Elmer Jacobo — Full-stack developer, creator of Eskala. Web apps, mobile apps and custom software for businesses." width="100%">
   </picture>
 </a>
 
 <br>
 
 <p align="center">
-  <a href="https://elmerjacobo.dev/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-web-dark.svg"><img src="assets/icon-web-light.svg" width="22" height="22" alt="Website" title="Website"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://elmerjacobo.dev/en/blog"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-blog-dark.svg"><img src="assets/icon-blog-light.svg" width="22" height="22" alt="Blog" title="Blog"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://eskala.dev/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-web-dark.svg"><img src="assets/icon-web-light.svg" width="22" height="22" alt="Website" title="Website"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://eskala.dev/en/blog"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-blog-dark.svg"><img src="assets/icon-blog-light.svg" width="22" height="22" alt="Blog" title="Blog"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/elmerjacobo97"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-linkedin-dark.svg"><img src="assets/icon-linkedin-light.svg" width="22" height="22" alt="LinkedIn" title="LinkedIn"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.tiktok.com/@elmerjacobo.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-tiktok-dark.svg"><img src="assets/icon-tiktok-light.svg" width="22" height="22" alt="TikTok" title="TikTok"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="mailto:contacto@elmerjacobo.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-mail-dark.svg"><img src="assets/icon-mail-light.svg" width="22" height="22" alt="Email" title="Email"></picture></a>
+  <a href="mailto:hola@eskala.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-mail-dark.svg"><img src="assets/icon-mail-light.svg" width="22" height="22" alt="Email" title="Email"></picture></a>
 </p>
 
 <p align="center">
-  Currently at <a href="https://abeha.mx"><b>ABEHA</b></a> · Freelance full-stack developer · <a href="https://elmerjacobo.dev/en">elmerjacobo.dev</a>
+  Currently at <a href="https://abeha.mx"><b>ABEHA</b></a> · Freelance full-stack developer · Creator of Eskala · <a href="https://eskala.dev/en">eskala.dev</a>
 </p>
 
 ### In production
@@ -39,9 +39,9 @@
 
 ### Latest articles
 
-- [The Index Exists but Postgres Won't Use It: 4 Causes](https://elmerjacobo.dev/en/blog/postgres-indice-no-usado)
-- [Stripe charged the customer and they still have no access: 4 webhook mistakes](https://elmerjacobo.dev/en/blog/stripe-webhooks-errores)
-- [Your agent ignores your instructions: 4 causes and how to fix them](https://elmerjacobo.dev/en/blog/agente-ignora-instrucciones)
+- [The Index Exists but Postgres Won't Use It: 4 Causes](https://eskala.dev/en/blog/postgres-indice-no-usado)
+- [Stripe charged the customer and they still have no access: 4 webhook mistakes](https://eskala.dev/en/blog/stripe-webhooks-errores)
+- [Your agent ignores your instructions: 4 causes and how to fix them](https://eskala.dev/en/blog/agente-ignora-instrucciones)
 
 ### Stack
 
@@ -55,5 +55,5 @@
 <br>
 
 <p align="center">
-  <sub>Free developer cheatsheets (Git, React, Next.js, TypeScript & more) at <a href="https://elmerjacobo.dev/es">elmerjacobo.dev/es</a></sub>
+  <sub>Free developer cheatsheets (Git, React, Next.js, TypeScript & more) at <a href="https://eskala.dev/es">eskala.dev/es</a></sub>
 </p>

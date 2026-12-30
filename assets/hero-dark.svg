@@ -1,8 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="440" viewBox="0 0 1200 440" fill="none">
 <defs>
   <radialGradient id="glow" cx="50%" cy="0%" r="65%" fx="50%" fy="0%">
-    <stop offset="0%" stop-color="#E8DCC0" stop-opacity="0.07"/>
-    <stop offset="100%" stop-color="#0A0A09" stop-opacity="0"/>
+    <stop offset="0%" stop-color="#6B8AFF" stop-opacity="0.07"/>
+    <stop offset="100%" stop-color="#080B14" stop-opacity="0"/>
   </radialGradient>
   <clipPath id="frame">
     <rect x="0.5" y="0.5" width="1199" height="439" rx="16"/>
@@ -18,37 +18,38 @@
 .pill{font-family:"GP",ui-monospace,monospace;font-size:13px;letter-spacing:1.6px}
 </style>
 <g clip-path="url(#frame)">
-  <rect width="1200" height="440" fill="#0A0A09"/>
+  <rect width="1200" height="440" fill="#080B14"/>
   <rect width="1200" height="440" fill="url(#glow)"/>
 </g>
-<rect x="0.5" y="0.5" width="1199" height="439" rx="16" stroke="#282825" stroke-width="1"/>
+<rect x="0.5" y="0.5" width="1199" height="439" rx="16" stroke="#252E47" stroke-width="1"/>
 
-<text class="meta" x="56" y="56" fill="#8C897F">[ FULL-STACK DEVELOPER ]</text>
-<text class="meta" x="1144" y="56" fill="#8C897F" text-anchor="end">TRUJILLO, PE · REMOTE · UTC-5</text>
+<text class="meta" x="56" y="56" fill="#7F8BAA">[ FULL-STACK DEVELOPER · CREATOR OF ESKALA ]</text>
+<text class="meta" x="1144" y="56" fill="#7F8BAA" text-anchor="end">TRUJILLO, PE · REMOTE · UTC-5</text>
 
-<line x1="56" y1="80" x2="1144" y2="80" stroke="#282825" stroke-width="1"/>
+<line x1="56" y1="80" x2="1144" y2="80" stroke="#252E47" stroke-width="1"/>
 
-<text class="title" x="52" y="186" fill="#F3F0E8">ELMER JACOBO</text>
-<text class="lead" x="56" y="232" fill="#C8C5BC">Web apps, mobile apps and custom software for businesses.</text>
+<text class="title" x="52" y="186" fill="#EAF0FF">ELMER JACOBO</text>
+<text class="lead" x="56" y="232" fill="#B4BFDB">Web apps, mobile apps and custom software for businesses.</text>
 
-<rect x="56" y="264" width="1088" height="74" rx="12" fill="#0F0F0E" stroke="#282825" stroke-width="1"/>
-<line x1="418.5" y1="264" x2="418.5" y2="338" stroke="#282825" stroke-width="1"/>
-<line x1="781.5" y1="264" x2="781.5" y2="338" stroke="#282825" stroke-width="1"/>
+<rect x="56" y="264" width="1088" height="74" rx="12" fill="#0B0F1A" stroke="#252E47" stroke-width="1"/>
+<line x1="418.5" y1="264" x2="418.5" y2="338" stroke="#252E47" stroke-width="1"/>
+<line x1="781.5" y1="264" x2="781.5" y2="338" stroke="#252E47" stroke-width="1"/>
 
-<text class="stat-val" x="80" y="301" fill="#E8DCC0">4+</text>
-<text class="stat-lbl" x="80" y="324" fill="#8C897F">YEARS BUILDING</text>
+<text class="stat-val" x="80" y="301" fill="#6B8AFF">4+</text>
+<text class="stat-lbl" x="80" y="324" fill="#7F8BAA">YEARS BUILDING</text>
 
-<text class="stat-val" x="443" y="301" fill="#E8DCC0">380+</text>
-<text class="stat-lbl" x="443" y="324" fill="#8C897F">ACTIVE USERS</text>
+<text class="stat-val" x="443" y="301" fill="#6B8AFF">380+</text>
+<text class="stat-lbl" x="443" y="324" fill="#7F8BAA">ACTIVE USERS</text>
 
-<text class="stat-val" x="806" y="301" fill="#E8DCC0">3</text>
-<text class="stat-lbl" x="806" y="324" fill="#8C897F">COUNTRIES WITH AN APP</text>
+<text class="stat-val" x="806" y="301" fill="#6B8AFF">3</text>
+<text class="stat-lbl" x="806" y="324" fill="#7F8BAA">COUNTRIES WITH AN APP</text>
 
-<line x1="56" y1="364" x2="1144" y2="364" stroke="#282825" stroke-width="1"/>
+<line x1="56" y1="364" x2="1144" y2="364" stroke="#252E47" stroke-width="1"/>
 
-<text class="meta" x="56" y="405" fill="#E8DCC0">ELMERJACOBO.DEV</text>
+<g transform="translate(56 389) scale(2.5)"><rect x="2" y="0" width="6" height="2" fill="#6B8AFF"/><rect x="1" y="3" width="6" height="2" fill="#EAF0FF"/><rect x="0" y="6" width="6" height="2" fill="#EAF0FF"/></g>
+<text class="meta" x="90" y="405" fill="#EAF0FF">ESKALA.DEV</text>
 
-<rect x="844" y="382" width="300" height="34" rx="8" fill="#141413" stroke="#3E3E39" stroke-width="1"/>
-<circle cx="868" cy="399" r="3.5" fill="#E8DCC0"/>
-<text class="pill" x="886" y="404" fill="#F3F0E8">AVAILABLE FOR PROJECTS</text>
+<rect x="844" y="382" width="300" height="34" rx="8" fill="#0F1422" stroke="#3A4566" stroke-width="1"/>
+<circle cx="868" cy="399" r="3.5" fill="#6B8AFF"/>
+<text class="pill" x="886" y="404" fill="#EAF0FF">AVAILABLE FOR PROJECTS</text>
 </svg>
