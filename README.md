@@ -32,7 +32,7 @@
 | :-- | :-- |
 | **[cmac](https://github.com/elmerjacobo97/cmac)** | Rust CLI to inspect what fills your Mac, clean it safely, and uninstall apps with leftovers |
 | **[Forge](https://github.com/elmerjacobo97/forge)** | Developer workspace: dev board, ideas, resources, uptime monitor, and webhook inspector (Web, CLI & MCP) |
-| **[Gastly](https://github.com/elmerjacobo97/Gastly)** | Personal finance tracker for expenses, budgets, installments, and loans (Next.js & CLI) |
+| **[Eskala Cash](https://github.com/elmerjacobo97/eskala-cash)** | Personal finance tracker for expenses, budgets, installments, and loans (Next.js & CLI) |
 | **[DriftWatch](https://github.com/elmerjacobo97/driftwatch)** | Alerts you when an external API changes its schema |
 | **[Spec Flow Skills](https://github.com/elmerjacobo97/spec-flow-skills)** | Spec-driven development workflow for Claude Code |
 | **[Architecture Skills](https://github.com/elmerjacobo97/tech-architecture-skills)** | Architecture rules for Next.js, React, Nuxt, and Flutter |
