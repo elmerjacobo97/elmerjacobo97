@@ -1,7 +1,7 @@
 <a href="https://eskala.dev/en">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg">
-    <img src="assets/hero-light.svg" alt="Elmer Jacobo — Full-stack developer, creator of Eskala. Web apps, mobile apps and custom software for businesses." width="100%">
+    <img src="assets/hero-light.svg" alt="Elmer Jacobo, full-stack developer, creator of Eskala. Web apps, mobile apps and custom software for businesses." width="100%">
   </picture>
 </a>
 
@@ -33,6 +33,7 @@
 | **[cmac](https://github.com/elmerjacobo97/cmac)** | Rust CLI to inspect what fills your Mac, clean it safely, and uninstall apps with leftovers |
 | **[Forge](https://github.com/elmerjacobo97/forge)** | Developer workspace: dev board, ideas, resources, uptime monitor, and webhook inspector (Web, CLI & MCP) |
 | **[Eskala Cash](https://github.com/elmerjacobo97/eskala-cash)** | Personal finance tracker for expenses, budgets, installments, and loans (Next.js & CLI) |
+| **[Eskala Book](https://github.com/elmerjacobo97/eskala-book)** | Technical handbook in Spanish and skills for AI agents: TypeScript, React, Next.js, Laravel, PostgreSQL, and Git |
 | **[DriftWatch](https://github.com/elmerjacobo97/driftwatch)** | Alerts you when an external API changes its schema |
 | **[Spec Flow Skills](https://github.com/elmerjacobo97/spec-flow-skills)** | Spec-driven development workflow for Claude Code |
 | **[Architecture Skills](https://github.com/elmerjacobo97/tech-architecture-skills)** | Architecture rules for Next.js, React, Nuxt, and Flutter |
