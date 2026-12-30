@@ -11,7 +11,7 @@
   <a href="https://eskala.dev/en"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-web-dark.svg"><img src="assets/icon-web-light.svg" width="22" height="22" alt="Website" title="Website"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://eskala.dev/en/blog"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-blog-dark.svg"><img src="assets/icon-blog-light.svg" width="22" height="22" alt="Blog" title="Blog"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="https://www.linkedin.com/in/elmerjacobo97"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-linkedin-dark.svg"><img src="assets/icon-linkedin-light.svg" width="22" height="22" alt="LinkedIn" title="LinkedIn"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://www.tiktok.com/@elmerjacobo.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-tiktok-dark.svg"><img src="assets/icon-tiktok-light.svg" width="22" height="22" alt="TikTok" title="TikTok"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://www.tiktok.com/@eskaladev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-tiktok-dark.svg"><img src="assets/icon-tiktok-light.svg" width="22" height="22" alt="TikTok" title="TikTok"></picture></a>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
   <a href="mailto:hola@eskala.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icon-mail-dark.svg"><img src="assets/icon-mail-light.svg" width="22" height="22" alt="Email" title="Email"></picture></a>
 </p>
 
