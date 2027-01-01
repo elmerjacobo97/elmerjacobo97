@@ -34,7 +34,6 @@
 | **[Eskala Desk](https://github.com/elmerjacobo97/eskala-desk)** | Developer workspace: dev board, work log, docs, prototypes, posts, and resources (Web, CLI & MCP) |
 | **[Eskala Cash](https://github.com/elmerjacobo97/eskala-cash)** | Personal finance tracker for expenses, budgets, installments, and loans (Next.js & CLI) |
 | **[Eskala Book](https://github.com/elmerjacobo97/eskala-book)** | Technical handbook in Spanish and skills for AI agents: TypeScript, React, Next.js, Laravel, PostgreSQL, and Git |
-| **[DriftWatch](https://github.com/elmerjacobo97/driftwatch)** | Alerts you when an external API changes its schema |
 | **[Eskala Spec](https://github.com/elmerjacobo97/eskala-spec)** | Spec-driven development workflow for Claude Code |
 | **[Eskala Arch](https://github.com/elmerjacobo97/eskala-arch)** | Architecture rules for Next.js, React, Nuxt, and Flutter |
 
